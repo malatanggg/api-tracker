@@ -1,0 +1,16 @@
+{
+  "name": "API Tracker",
+  "version": "1.0",
+  "description": "Hover to see which API this component triggered",
+  "manifest_version": 3,
+  "permissions": ["scripting"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
